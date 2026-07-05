@@ -171,7 +171,8 @@ nav a:hover {
     box-shadow: 0 15px 35px rgba(255, 215, 0, 0.2);
 }
 
-.info-card h3, p {
+.info-card h3,
+.info-card p {
     font-family: Montserrat;
 }
 
@@ -348,58 +349,76 @@ footer {
     transform: scale(1.05);
 }
 
+@media (max-width: 768px) {
 
+    header {
+        height: auto;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
 
+    .whiplash-logo {
+        width: 180px;
+    }
 
+    nav {
+        margin-left: 0;
+        gap: 20px;
+        padding: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
 
+    .search-box {
+        margin-left: 0;
+    }
 
+    .fb-icon,
+    .ig-icon {
+        margin-left: 0;
+    }
 
+    #contact-hero {
+        height: 350px;
+        margin-top: 220px;
+    }
 
+    .hero-content h1 {
+        font-size: 40px;
+    }
 
+    .hero-content p {
+        font-size: 16px;
+        padding: 0 15px;
+    }
 
+    #contact-info,
+    #contact-form,
+    #social-media {
+        padding: 70px 20px;
+    }
 
+    .info-card {
+        width: 90%;
+        max-width: 350px;
+    }
 
+    .social-icons {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
 
+    .social-icons a {
+        font-size: 35px;
+    }
 
+    .section-title {
+        font-size: 32px;
+    }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    input,
+    textarea {
+        font-size: 15px;
+    }
+}

@@ -413,3 +413,85 @@ footer {
 
 
 
+@media (max-width: 768px) {
+
+    header {
+        height: auto;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .whiplash-logo {
+        width: 180px;
+    }
+
+    nav {
+        margin-left: 0;
+        gap: 20px;
+        padding: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .search-box {
+        margin-left: 0;
+    }
+
+    .fb-icon,
+    .ig-icon {
+        margin-left: 0;
+    }
+
+    #news-hero {
+    background-position: center center;
+    }
+    #news-hero h1 {
+        font-size: 40px;
+    }
+
+    #news-hero p {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+
+    .news-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .news-image img {
+        max-width: 100%;
+    }
+
+    .news-content h3 {
+        font-size: 28px;
+    }
+
+    .fact-row,
+    .reverse {
+        flex-direction: column;
+    }
+
+    .fact-text {
+        text-align: center;
+    }
+
+    .fact-text h3 {
+        font-size: 26px;
+    }
+
+    .question-card {
+        padding: 20px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    #featured-news,
+    #facts,
+    #quiz {
+        padding: 70px 20px;
+    }
+}

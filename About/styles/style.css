@@ -207,7 +207,7 @@ nav a:hover {
     background: linear-gradient(
         to right,
         transparent,
-        rgba (255, 215, 0, 0.4)
+        rgba(255, 215, 0, 0.4),
         transparent
     );
 }
@@ -432,4 +432,80 @@ footer {
     transform: scale(1.05);
 }
 
+@media (max-width: 768px) {
 
+    header {
+        height: auto;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .whiplash-logo {
+        width: 180px;
+    }
+
+    nav {
+        margin-left: 0;
+        gap: 20px;
+        padding: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .search-box {
+        margin-left: 0;
+    }
+
+    .fb-icon,
+    .ig-icon {
+        margin-left: 0;
+    }
+
+    body {
+        padding-top: 220px;
+    }
+
+    #about-hero {
+        height: 400px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+
+    .creator-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .creator-card {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .timeline {
+        padding-left: 15px;
+    }
+
+    .timeline-title,
+    .section-title {
+        font-size: 32px;
+    }
+
+    #creators,
+    #history,
+    #values {
+        padding: 70px 20px;
+    }
+
+    .value-card {
+        width: 90%;
+        max-width: 350px;
+    }
+}
