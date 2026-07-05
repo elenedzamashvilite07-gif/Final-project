@@ -3,3 +3,403 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+header {
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    background-color: #1A1A1A;
+    border-bottom: 3px solid #D4AF37;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.whiplash-logo {
+    width: 250px;
+}
+
+nav {
+    display: flex;
+    gap: 70px;
+    background: #0D0D0D90;
+    backdrop-filter: blur(10px);
+    padding: 20px 40px;
+    border-radius: 7px;
+    margin-left: 50px;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-family: Montserrat;
+    border-color: #1A1A1A;
+    border: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #D4AF37;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: #1A1A1A;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-left: 30px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    padding: 8px 12px;
+    background: transparent;
+    color: #FFFFFF;
+    width: 150px;
+    font-family: Montserrat;
+}
+
+.search-box .glass-icon {
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    background: #D4AF37;
+    color: #000;
+}
+
+.active {
+    color: #D4AF37;
+}
+
+.fb-icon {
+    width: 30px;
+    height: 30px;
+    color: #FFFFFF;
+    font-size: 30px;
+    margin-left: 140px;
+    border: 1px solid #D4AF37;
+    border-radius: 50%;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.ig-icon {
+    color: white;
+    width: 30px;
+    height: 30px;
+    font-size: 30px;
+    margin-left: 20px;
+    border: 1px solid #D4AF37;
+    border-radius: 50%;
+    padding: 5px;
+    cursor: pointer;
+}
+
+#contact-hero {
+    height: 450px;
+    background-image: url("../images/cover.avif");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.hero-content {
+    z-index: 1;
+    position: relative;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    font-family: Bebas Neue;
+    margin-bottom: 15px;
+}
+
+.hero-content h1::after {
+    content: "";
+    display: block;
+    width: 120px;
+    height: 3px;
+    background-color: #D4AF37;
+    margin: 15px auto;
+}
+
+.hero-content p {
+    font-family: Montserrat;
+    font-size: 18px;
+}
+
+#contact-info {
+    padding: 100px 50px;
+    background: #111;
+}
+
+.info-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.info-card {
+    background: #1A1A1A;
+    width: 300px;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 40px 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(255, 215, 0, 0.2);
+}
+
+.info-card h3, p {
+    font-family: Montserrat;
+}
+
+.info-card i {
+    font-size: 40px;
+    color: #D4AF37;
+    margin-bottom: 20px;
+}
+
+#contact-form {
+    padding: 100px 50px;
+    background: #0D0D0D;
+} 
+
+form {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input, textarea {
+    padding: 18px;
+    background: #1A1A1A;
+    color: #FFFFFF;
+    border: 1px solid #333;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: Montserrat;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #D4AF37;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+}
+
+textarea {
+    height: 180px;
+    resize: none;
+}
+
+form button {
+    background: #D4AF37;
+    color: #000;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+#social-media {
+    padding: 50px 50px;
+    background: #111;
+    text-align: center;
+}
+
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 45px;
+    font-family: Montserrat;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #D4AF37;
+    transform: translateY(-5px);
+}
+
+.section-title {
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+    position: relative;
+    font-family: Bebas Neue;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -15px;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: #D4AF37;
+}
+
+footer {
+    padding: 60px 20px;
+    background: #000;
+    color: white;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.footer-content h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    font-family: Bebas Neue;
+}
+
+.socials {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.socials a {
+    color: #FFFFFF;
+    text-decoration: none;
+    opacity: 0.7;
+    transition: 0.3s;
+    font-family: Montserrat;
+}
+
+.socials a:hover {
+    opacity: 1;
+    color: #D4AF37;
+}
+
+.copy {
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.5;
+    font-family: Montserrat;
+}
+
+.footer-content p {
+    font-family: Montserrat;
+    font-size: 17px;
+}
+
+.tbc {
+    margin-top: 25px;
+    font-family: Montserrat;
+    font-size: 17px;
+}
+
+.tbc p {
+    margin-bottom: 10px;
+    opacity: 0.7;
+}
+
+.tbc img {
+    width: 70px;
+    transition: 0.3s;
+}
+
+.tbc img:hover {
+    transform: scale(1.05);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
